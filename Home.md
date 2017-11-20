@@ -3,10 +3,9 @@
 
 ![](https://github.com/purien/bmodel/blob/master/img/image008.png)
 
+### HR is the quantity of hashes needed for the production of BR (12,5 BTC in 2017) bitcoins.
 * BR = Block Reward (in BTC):	12,5
 * HR =HashRate x 600s = 12 10^6 x 600 (in Tera Hash): 7,2 10^9
-
-### HR is the quantity of hashes needed for the production of BR (12,5 BTC in 2017) bitcoins.
 ### µ is a physical factor (in $/hash) relying on the rig technology.
 
 ![](https://github.com/purien/bmodel/blob/master/img/image010.png)

@@ -40,6 +40,37 @@
 
 ![](https://github.com/purien/bmodel/blob/master/img/image024.png)
 
+### Where k is the market incitement factor. We deduce from these hypothesizes that the number of rigs increases/decreases exponentially according to the sign of m. 
+### 1/λ is the market constant time.
+
+![](https://github.com/purien/bmodel/blob/master/img/image026.png)
+
+![](https://github.com/purien/bmodel/blob/master/img/image028.png)
+
+### Furthermore when the valorization m is positive the hashrate h(t), the cost c(t), the market price p(t), and the valorization v(t) increase exponentially.
+
+![](https://github.com/purien/bmodel/blob/master/img/image030.png)
+
+![](https://github.com/purien/bmodel/blob/master/img/image032.png)
+
+![](https://github.com/purien/bmodel/blob/master/img/image034.png)
+
+![](https://github.com/purien/bmodel/blob/master/img/image036.png)
+
+### When the valorization m is negative, the rigs lose money, their number decreases; λ is negative, and consequently the hashrate decreases. The network lowers the production price c(t). The market price p(t) decreases until the valorization becomes positive again.
+### The growth limit is induced by the energy consumption, which relies on the rigs number. At this point the k factor will be null, implying a null value of λ, and therefore :
+
+![](https://github.com/purien/bmodel/blob/master/img/image038.png)
+
+![](https://github.com/purien/bmodel/blob/master/img/image040.png)
+
+![](https://github.com/purien/bmodel/blob/master/img/image042.png)
+
+![](https://github.com/purien/bmodel/blob/master/img/image044.png)
+
+![](https://github.com/purien/bmodel/blob/master/img/image046.png)
+
+
 
 
 

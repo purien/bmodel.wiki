@@ -18,7 +18,7 @@
 * β = The number of hashes produced by a rig (in THs): 14
 * µ = 5,52 10^-6 $/TH
 * c = 3183 $/BTC = µ HR/BR
-* m = The _Market Valorization_ Factor: 1
+* m = The _Market Valorization Factor_: 1
 * 1/λ = The _Market Time Constant_: 174 days (price doubles every 144 days, 3 months)
 * 1/k = 1/(Market Incitement Factor) = m β µ 1/λ = profit / λ: 1163 $
 

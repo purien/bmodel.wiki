@@ -16,7 +16,7 @@
 * PE = Power Efficiency (in Joule per Giga Hash per second); 0,1
 * EC = Energy Cost (in $/KWh): 0,15
 * β = The number of hashes produced by a rig (in THs): 14
-* µ = 5,52 10^6 $/TH
+* µ = 5,52 10^-6 $/TH
 * c = 3183 $/BTC
 * m = The Market Valorization Factor: 1
 * 1/λ = The Market Time Constant:174 days

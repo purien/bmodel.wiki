@@ -5,19 +5,19 @@
 
 ### HR is the quantity of hashes needed for the production of BR bitcoins (the block reward is 12,5 BTC in 2017). Typically, given a hash rate h(t), 10 minutes (600 seconds) are needed to release HR, i.e. HR= 600 x h(t). 
 * BR = Block Reward (in BTC):	12,5
-* HR =HashRate x 600s = 12 10^6 x 600 (in Tera Hash): 7,2 10^9
+* HR = HashRate x 600s = 12 10^6 x 600 (in Tera Hash): 7,2 10^9
 * HR/BR = 576.000.000 = 576 10^6 TH/BTC
 
 ### µ is a physical factor (in $/hash) relying on the rig technology.
 
 ![](https://github.com/purien/bmodel/blob/master/img/image010.png)
 
-* RA =Rig Amortization (in $/year/rig): 600
+* RA = Rig Amortization (in $/year/rig): 600
 * PE = Power Efficiency (in Joule per Giga Hash per second); 0,1
 * EC = Energy Cost (in $/KWh): 0,15
 * β = The number of hashes produced by a rig (in THs): 14
 * µ = 5,52 10^-6 $/TH
-* c = 3183 $/BTC
+* c = 3183 $/BTC = µ HR/BR
 * m = The Market Valorization Factor: 1
 * 1/λ = The Market Time Constant:174 days
 * 1/k = 1/(Market Incitement Factor) = m β µ 1/λ = profit / λ: 1163 $

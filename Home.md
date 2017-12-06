@@ -20,7 +20,8 @@
 * c = 3183 $/BTC = µ HR/BR
 * m = The _Market Valorization Factor_: 1
 * 1/λ = The _Market Time Constant_: 174 days (price doubles every 144 days, 3 months)
-* 1/k = 1/(Market Incitement Factor) = m β µ 1/λ = profit / λ: 1163 $
+* profit = m β µ (in $/rig/s) = 6,68 $/rig/day
+* 1/k = 1/(_Market Incitement Factor_) = m β µ 1/λ = profit / λ: 1163 $
 
 ![](https://github.com/purien/bmodel/blob/master/img/image012.png)
 

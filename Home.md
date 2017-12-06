@@ -6,7 +6,7 @@
 ### HR is the quantity of hashes needed for the production of BR bitcoins (the block reward is 12,5 BTC in 2017). Typically, given a hash rate h(t), 10 minutes (600 seconds) are needed to release HR, i.e. HR= 600 x h(t). 
 * BR = Block Reward (in BTC):	12,5
 * HR =HashRate x 600s = 12 10^6 x 600 (in Tera Hash): 7,2 10^9
-* HR/BR = 576.000.000 TH/BTC
+* HR/BR = 576.000.000 = 576 10^6 TH/BTC
 
 ### µ is a physical factor (in $/hash) relying on the rig technology.
 

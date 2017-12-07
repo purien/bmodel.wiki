@@ -15,7 +15,7 @@
 * RA = Rig Amortization (in $/year/rig): 600
 * PE = Power Efficiency (in Joule per Giga Hash per second); 0,1
 * EC = Energy Cost (in $/KWh): 0,15
-* β = The number of hashes produced by a rig (in THs): 14
+* β = The number of hashes produced by a rig per second (in THs): 14
 * µ = 5,52 10^-6 $/TH
 * c = 3183 $/BTC = µ HR/BR
 * m = The _Market Valorization Factor_: 1
@@ -83,6 +83,8 @@
 ### c(t) = µ/α h(t)
 ### v(t) = m c(t) 
 ### h(t) = β r(t) 
+### profit is the profit in $ per rig and per second
+### profit = v(t) α / r(t) =  m µ/α h(t) α / r(t) = m µ β
 ### dr = k dg  
 ### dg = v(t) db  
 ### dr = k v(t) db = k α v(t) dt = k α m c(t) dt =  k α m h(t) µ / α  dt 

@@ -74,8 +74,12 @@
 ![](https://github.com/purien/bmodel/blob/master/img/image046.png)
 
 ## Short demonstration
-### α = db/dt = number of bitcoins produced per second (BTC/s)
 ### h(t) is the hashrate in H/s
+### ∆T is the mining time per block (600s)
+### α = db/dt = number of bitcoins produced per second (BTC/s)
+### α  ≈ BR/∆T
+### HR ≈ h(t) ∆T
+### c(t) = μ HR/BR
 ### c(t) = µ/α h(t)
 ### v(t) = m c(t) 
 ### h(t) = β r(t) 

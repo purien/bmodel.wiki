@@ -76,7 +76,8 @@
 ## Short demonstration
 ### α = db/dt = number of bitcoins produced per second (BTC/s)
 ### h(t) is the hashrate in H/s
-### c(t) = h(t) µ/α 
+### c(t) = µ/α h(t)
+### v(t) = m c(t) 
 ### h(t) = β r(t) 
 ### dr = k dg  
 ### dg = v(t) db  

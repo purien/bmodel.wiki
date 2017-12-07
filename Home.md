@@ -72,3 +72,12 @@
 ![](https://github.com/purien/bmodel/blob/master/img/image044.png)
 
 ![](https://github.com/purien/bmodel/blob/master/img/image046.png)
+
+## Short demonstration
+### α = db/dt = number of bitcoins produced per second (BTC/s)
+### h(t) is the hashrate in H/s
+### c(t) = h(t) µ/α 
+### h(t) = β r(t) 
+### dr = k dg  
+### dg = v(t) db  
+### dr = k v(t) db = k α v(t) dt = k α m c(t) dt =  k α m h(t) µ / α  dt = k m µ β r(t) dt = λ r(t) dt

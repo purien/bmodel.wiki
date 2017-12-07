@@ -80,4 +80,6 @@
 ### h(t) = β r(t) 
 ### dr = k dg  
 ### dg = v(t) db  
-### dr = k v(t) db = k α v(t) dt = k α m c(t) dt =  k α m h(t) µ / α  dt = k m µ β r(t) dt = λ r(t) dt
+### dr = k v(t) db = k α v(t) dt = k α m c(t) dt =  k α m h(t) µ / α  dt 
+### dr = k m µ β r(t) dt = λ r(t) dt
+

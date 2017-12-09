@@ -73,6 +73,10 @@
 
 ![](https://github.com/purien/bmodel/blob/master/img/image046.png)
 
+## Non constant valorization
+### If the valorization m(t) is non constant
+![](https://github.com/purien/bmodel/blob/master/img/image128.png)
+
 ## Short demonstration
 ### h(t) is the hashrate in H/s
 ### ∆T is the mining time per block (600s)

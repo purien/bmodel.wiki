@@ -34,12 +34,15 @@
 
 ![](https://github.com/purien/bmodel/blob/master/img/image016.png) ![](https://github.com/purien/bmodel/blob/master/img/image018.png)
 
-
 ### The rigs make money if the market valorization factor (m) is positive. The profit in $, per rig and per second is:
 
 ![](https://github.com/purien/bmodel/blob/master/img/image020.png)
 
-### We assume that the number of rigs r(t) increases with the miners' gain g(t) (expressed in $) according to a constant k ≥ 0 factor.
+### The miner's gain g(t) (in $) relies on the valorization v(t) and on the number b(t) of bitcoins, according to the relation:
+
+![](https://github.com/purien/bmodel/blob/master/img/image090a.png)
+
+### We assume that the number of rigs r(t) increases with the miners' gain g(t) according to a constant k ≥ 0 factor.
 
 ![](https://github.com/purien/bmodel/blob/master/img/image024.png)
 

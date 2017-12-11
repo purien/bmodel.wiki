@@ -75,7 +75,7 @@
 
 ## Non constant valorization
 ### If the valorization m(t) is non constant
-![](https://github.com/purien/bmodel/blob/master/img/image128.png)
+![](https://github.com/purien/bmodel/blob/master/img/image026.png)
 
 ## Short demonstration
 ### h(t) is the hashrate in H/s

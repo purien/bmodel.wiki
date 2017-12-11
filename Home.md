@@ -46,13 +46,13 @@
 ### Where k is the market incitement factor. We deduce from these hypothesizes that the number of rigs increases/decreases exponentially according to the sign of m. 
 ### 1/λ is the market constant time.
 
-![](https://github.com/purien/bmodel/blob/master/img/image028a.png)
+![](https://github.com/purien/bmodel/blob/master/img/image028.png)
 
 ![](https://github.com/purien/bmodel/blob/master/img/image030.png)
 
 ### Furthermore when the valorization m is positive the hashrate h(t), the cost c(t), the market price p(t), and the valorization v(t) increase exponentially.
 
-![](https://github.com/purien/bmodel/blob/master/img/image030.png)
+![](https://github.com/purien/bmodel/blob/master/img/image032a.png)
 
 ![](https://github.com/purien/bmodel/blob/master/img/image032.png)
 
@@ -89,8 +89,8 @@
 ### h(t) = β r(t) 
 ### profit is the profit in $ per rig and per second
 ### profit = v(t) α / r(t) =  m µ/α h(t) α / r(t) = m µ β
-### dr = k dg  
 ### dg = v(t) db  
-### dr = k v(t) db = k α v(t) dt = k α m c(t) dt =  k α m h(t) µ / α  dt 
+### dg = α v(t) dt = α m c(t) dt = α m h(t) µ / α dt = m µ β r(t) dt
+### dr = k dg  
 ### dr = k m µ β r(t) dt = λ r(t) dt
 

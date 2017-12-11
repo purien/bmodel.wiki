@@ -46,7 +46,7 @@
 ### Where k is the market incitement factor. We deduce from these hypothesizes that the number of rigs increases/decreases exponentially according to the sign of m. 
 ### 1/λ is the market constant time.
 
-![](https://github.com/purien/bmodel/blob/master/img/image028.png)
+![](https://github.com/purien/bmodel/blob/master/img/image028a.png)
 
 ![](https://github.com/purien/bmodel/blob/master/img/image030.png)
 

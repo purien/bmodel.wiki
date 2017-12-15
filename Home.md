@@ -88,6 +88,8 @@
 ### If the valorization m(t) is non constant (k(t) could be also non constant)
 ![](https://github.com/purien/bmodel/blob/master/img/image136b.png)
 
+### β µ is the cost in $/rig/s
+
 ## Short demonstration
 ### h(t) is the hashrate in H/s
 ### ∆T is the mining time per block (600s)

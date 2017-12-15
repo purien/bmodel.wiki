@@ -85,7 +85,7 @@
 ![](https://github.com/purien/bmodel/blob/master/img/image046.png)
 
 ## Non constant valorization
-### If the valorization m(t) is non constant
+### If the valorization m(t) is non constant (k(t) could be also non constant)
 ![](https://github.com/purien/bmodel/blob/master/img/image136b.png)
 
 ## Short demonstration

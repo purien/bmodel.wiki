@@ -13,7 +13,7 @@
 ![](https://github.com/purien/bmodel/blob/master/img/image010.png)
 
 * RA = Rig Amortization (in $/year/rig): 600
-* PE = Power Efficiency (in Joule per Giga Hash per second); 0,1
+* PE = Power Efficiency (in Joule per Giga Hash); 0,1
 * EC = Energy Cost (in $/KWh): 0,15
 * β = The number of hashes produced by a rig per second (in THs): 14
 * µ = 5,52 10^-6 $/TH

@@ -78,6 +78,9 @@ For clarity purposes, the notation THs is used in spite of TH/s (Tera Hash per s
 ## Positive valorization
 
 ### When the valorization m is positive, λ is positive. The hashrate h(t), the cost c(t), the market price p(t), and the valorization v(t) increase exponentially.
+### The number of rigs is proportional to the hashrate, with is proportional to the difficulty parameter.
+
+![](https://github.com/purien/bmodel/blob/master/img/btcpricedifficulty.jpg)
 
 ## Negative valorization
 

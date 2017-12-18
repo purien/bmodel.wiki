@@ -106,7 +106,7 @@ For clarity purposes, the notation THs is used in spite of TH/s (Tera Hash per s
 ![](https://github.com/purien/bmodel/blob/master/img/strategy.jpg)
 
 ## Short demonstration
-### h(t) is the hashrate in H/s
+### h(t) is the hashrate in TH/s
 ### ∆T is the mining time per block (600s)
 ### α = db/dt = number of bitcoins produced per second (BTC/s)
 ### α  ≈ BR/∆T

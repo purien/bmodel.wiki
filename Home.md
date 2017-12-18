@@ -12,7 +12,7 @@
 
 ![](https://github.com/purien/bmodel/blob/master/img/image010.png)
 
-For clarity purposes, the notation THs is used in sipte of TH/s (Tera Hash per second).
+For clarity purposes, the notation THs is used in spite of TH/s (Tera Hash per second).
 
 * RA = Rig Amortization (in $/year/rig): 600
 * PE = Power Efficiency (in Joule per Giga Hash); 0,1

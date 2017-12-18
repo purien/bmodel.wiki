@@ -27,6 +27,11 @@
 ![](https://github.com/purien/bmodel/blob/master/img/image012.png)
 
 ### where r(t) is the number of rigs, h(t) the hashrate i.e. the number of hashes produced by the rigs' park every second.
+
+### RC= βµ is the production cost in $/rig/s. Remarking that RE= β PE is the energy (in KW) consummed by a rig, RC is sum of amortization (RA) and electricity price (24 x 365 x RE x PE), divided by the number of seconds per year, leads to:
+
+![](https://github.com/purien/bmodel/blob/master/img/image072d.png)
+
 ### The market valorization v(t) is defined as:
 
 ![](https://github.com/purien/bmodel/blob/master/img/image014.png)

@@ -71,9 +71,11 @@ For clarity purposes, the notation THs is used in spite of TH/s (Tera Hash per s
 
 ![](https://github.com/purien/bmodel/blob/master/img/image032.png)
 
+![](https://github.com/purien/bmodel/blob/master/img/image036.png)
+
 ![](https://github.com/purien/bmodel/blob/master/img/image034.png)
 
-![](https://github.com/purien/bmodel/blob/master/img/image036.png)
+![](https://github.com/purien/bmodel/blob/master/img/btcprice.jpg)
 
 ## Positive valorization
 

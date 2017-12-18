@@ -28,6 +28,8 @@
 
 ### where r(t) is the number of rigs, h(t) the hashrate i.e. the number of hashes produced by the rigs' park every second.
 
+![](https://github.com/purien/bmodel/blob/master/img/techno.jpg)
+
 ### RC= βµ is the rig cost in $ per second($/rig/s). Remarking that RE= β PE is the energy (in KW) consummed by a rig, RC is the sum of rig amortization (RA) and rig electricity cost (24 x 365 x RE x EC) per year, divided by the number of seconds per year:
 
 ![](https://github.com/purien/bmodel/blob/master/img/image072d.png)
@@ -40,9 +42,13 @@
 
 ![](https://github.com/purien/bmodel/blob/master/img/image016.png) ![](https://github.com/purien/bmodel/blob/master/img/image018.png)
 
-### The rigs make money if the market valorization factor (m) is positive. The profit in $, per rig and per second is:
+![](https://github.com/purien/bmodel/blob/master/img/arch01.jpg)
+
+### The rigs make money if the market valorization factor (m) is positive. The profit RP in $, per rig and per second is:
 
 ![](https://github.com/purien/bmodel/blob/master/img/image020.png)
+
+### i.e RP = m RC
 
 ### The miner's gain g(t) (in $) relies on the valorization v(t) and on the number b(t) of bitcoins, according to the relation:
 
@@ -69,7 +75,7 @@
 
 ## Positive valorization
 
-### When the valorization m is positive the hashrate h(t), the cost c(t), the market price p(t), and the valorization v(t) increase exponentially.
+### When the valorization m is positive, λ is positive. The hashrate h(t), the cost c(t), the market price p(t), and the valorization v(t) increase exponentially.
 
 ## Negative valorization
 
@@ -94,6 +100,8 @@
 ![](https://github.com/purien/bmodel/blob/master/img/image136b.png)
 
 ### βµ is the cost in $/rig/s, βµk is the profit in $/rig/s
+
+![](https://github.com/purien/bmodel/blob/master/img/strategy.jpg)
 
 ## Short demonstration
 ### h(t) is the hashrate in H/s

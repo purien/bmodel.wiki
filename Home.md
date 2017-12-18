@@ -20,15 +20,15 @@
 * c = 3183 $/BTC = µ HR/BR
 * m = The _Market Valorization Factor_: 1
 * 1/λ = The _Market Time Constant_: 174 days (price doubles every 144 days, 4 months)
-* profit = m β µ (in $/rig/s) = 6,68 $/rig/day
-* cost = β µ (in $/rig/s) = 6,68 $/rig/day
+* RC = rig cost = β µ (in $/rig/s) = 6,68 $/rig/day
+* RP = rig profit = m β µ (in $/rig/s) = 6,68 $/rig/day
 * 1/k = 1/(_Market Incitement Factor_) = m β µ 1/λ = profit / λ: 1163 $
 
 ![](https://github.com/purien/bmodel/blob/master/img/image012.png)
 
 ### where r(t) is the number of rigs, h(t) the hashrate i.e. the number of hashes produced by the rigs' park every second.
 
-### RC= βµ is the production cost in $/rig/s. Remarking that RE= β PE is the energy (in KW) consummed by a rig, RC is sum of amortization (RA) and electricity price (24 x 365 x RE x PE), divided by the number of seconds per year, leads to:
+### RC= βµ is the rig cost in $ per second($/rig/s). Remarking that RE= β PE is the energy (in KW) consummed by a rig, RC is the sum of rig amortization (RA) and rig electricity cost (24 x 365 x RE x EC) per year, divided by the number of seconds per year:
 
 ![](https://github.com/purien/bmodel/blob/master/img/image072d.png)
 

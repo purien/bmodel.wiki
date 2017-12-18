@@ -3,14 +3,16 @@
 
 ![](https://github.com/purien/bmodel/blob/master/img/image008.png)
 
-### HR is the quantity of hashes needed for the production of BR bitcoins (the block reward is 12,5 BTC in 2017). Typically, given a hash rate h(t), 10 minutes (600 seconds) are needed to release HR, i.e. HR= 600 x h(t). 
+### HR is the quantity of hashes needed for the production of BR bitcoins (the block reward is 12,5 BTC in 2017). Typically, given a hash rate h(t), 10 minutes (∆T= 600 seconds) are needed to release HR, i.e. HR= ∆T x h(t). 
 * BR = Block Reward (in BTC):	12,5
-* HR = HashRate x 600s = 12 10^6 x 600 (in Tera Hash): 7,2 10^9
+* HR = HashRate x 600s = 12 10^6 x 600 (in TeraHash - TH): 7,2 10^9
 * HR/BR = 576.000.000 = 576 10^6 TH/BTC
 
-### µ is a physical factor (in $/hash) relying on the rig technology.
+### µ is a physical factor (in $/TH) relying on the rig technology.
 
 ![](https://github.com/purien/bmodel/blob/master/img/image010.png)
+
+For clarity purposes, the notation THs is used in sipte of TH/s (Tera Hash per second).
 
 * RA = Rig Amortization (in $/year/rig): 600
 * PE = Power Efficiency (in Joule per Giga Hash); 0,1
@@ -19,7 +21,7 @@
 * µ = 5,52 10^-6 $/TH
 * c = 3183 $/BTC = µ HR/BR
 * m = The _Market Valorization Factor_: 1
-* 1/λ = The _Market Time Constant_: 174 days (price doubles every 144 days, 4 months)
+* 1/λ = The _Market Time Constant_: 174 days (the price doubles every 144 days, 4 months)
 * RC = rig cost = β µ (in $/rig/s) = 6,68 $/rig/day
 * RP = rig profit = m β µ (in $/rig/s) = 6,68 $/rig/day
 * 1/k = 1/(_Market Incitement Factor_) = m β µ 1/λ = profit / λ: 1163 $
@@ -58,7 +60,7 @@
 
 ![](https://github.com/purien/bmodel/blob/master/img/image024.png)
 
-### Where k is the market incitement factor. We deduce from these hypothesizes that the number of rigs increases/decreases exponentially according to the sign of m.
+### Where k is the market incitement factor. One rig is added every 1/k $ profit. We deduce from these hypothesizes that the number of rigs increases/decreases exponentially according to the sign of m.
 ![](https://github.com/purien/bmodel/blob/master/img/image028.png)
 ### 1/λ is the market constant time.
 ![](https://github.com/purien/bmodel/blob/master/img/image030.png)
